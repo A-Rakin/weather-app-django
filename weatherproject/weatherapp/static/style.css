@@ -1,0 +1,127 @@
+/* Import Google Fonts */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  color: #0f2c3e;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+/* Container */
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px;
+  width: 500px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Heading */
+.heading {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #13334c;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.15);
+}
+
+/* Input + Button */
+form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+input[type="text"] {
+  padding: 12px 15px;
+  border: 2px solid #c3d1e0;
+  border-radius: 12px;
+  outline: none;
+  font-size: 1rem;
+  width: 60%;
+  transition: 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #3c6e71;
+  box-shadow: 0px 0px 8px rgba(60, 110, 113, 0.4);
+}
+
+/* Button */
+.btn {
+  background: #13334c;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+  background: #1e5162;
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Weather Section */
+.weather {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+/* Left Side */
+.left {
+  text-align: left;
+}
+
+.temp {
+  font-size: 2.2rem;
+  font-weight: 600;
+}
+
+.city {
+  font-size: 1.6rem;
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+/* Right Side */
+.right {
+  text-align: center;
+}
+
+.icon img {
+  filter: drop-shadow(0px 4px 6px rgba(0,0,0,0.2));
+}
+
+.condition p {
+  margin: 5px 0;
+  font-size: 1rem;
+  color: #2d3e50;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
