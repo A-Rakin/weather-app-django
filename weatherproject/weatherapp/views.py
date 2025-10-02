@@ -13,7 +13,7 @@ def home(request):
     url = 'https://api.openweathermap.org/data/2.5/weather'
     PARAMS = {
         'q': city,
-        'appid': 'cd20c9c92a3d243a94c3bd10705e6d71',
+        'appid': '',
         'units': 'metric'
     }
 
